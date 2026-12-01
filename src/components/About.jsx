@@ -67,12 +67,12 @@ export default function Myinfo() {
               </div>
 
               <div className="flex gap-4 ml-17 mt-2 text-gray-400 ">
-                <Link to="https://www.linkedin.com/in/khadija-zafar-cs11/">
+                <a href="https://www.linkedin.com/in/khadija-zafar-cs11/">
                   <FaLinkedin size={18} />
-                </Link>
-                <Link to="https://github.com/khadijaZafar2511">
+                </a>
+                <a href="https://github.com/khadijaZafar2511">
                   <FaGithub size={18} />
-                </Link>
+                </a>
                 <div>
                   <SiX size={18} />
                 </div>
